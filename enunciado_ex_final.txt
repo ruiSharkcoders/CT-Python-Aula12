@@ -1,0 +1,42 @@
+
+Este projeto final serve para consolidar todos os conceitos aprendidos: importação de módulos, criação de funções 
+em ficheiros externos, ciclos (while/for), condições avançadas e manipulação de variáveis.
+
+O objetivo é criar um simulador de combate RPG por turnos entre um Mago (jogador) e um Monstro (computador).
+
+1. Ficheiro mecanicas.py
+    Neste ficheiro, deves criar a lógica matemática do jogo:
+    calcular_dano(ataque, defesa): Calcula a diferença entre ataque e defesa. Se o resultado for menor ou igual a zero, 
+    deve retornar sempre 1 (dano mínimo).
+    usar_pocao(vida_atual): Adiciona 15 pontos à vida atual, mas garante que o resultado nunca ultrapassa o máximo de 50 HP.
+    menu_combate(): Exibe as opções numeradas: 1-Ataque, 2-Cura, 3-Fugir.
+
+2. Ficheiro jogo.py
+    Este é o ficheiro principal que corre o jogo:
+    Imports: Deves importar o teu ficheiro mecanicas e os módulos random e time.
+    Variáveis: Mago (50 HP, 30 Mana) e Monstro (60 HP).
+    Ciclo Principal: Um while que mantém o combate ativo enquanto ambos estiverem vivos.
+
+Ações:
+    Ataque: Gasta 5 de Mana. Usa um ciclo for para criar uma animação de "A conjurar...".
+    Cura: Gasta 10 de Mana e usa a função do ficheiro externo.
+    Turno do Monstro: O monstro ataca automaticamente após a jogada do Mago.
+
+
+
+
+
+
+
+
+
+
+Desafio Extra:
+
+1. Golpe Crítico: Altera a lógica de combate para que todos os ataques tenham 15% de probabilidade de ser um "Crítico". 
+Se for crítico, o dano causado deve ser o dobro. Exibe a mensagem "GOLPE CRÍTICO!" quando isto acontecer.
+
+2. Sistema de Nível (Level Up): Se o Mago vencer a luta, ele sobe para o Nível 2. Ao subir de nível:
+    A sua vida máxima aumenta para 70 HP.
+    A sua Mana é totalmente restaurada.
+    O programa deve anunciar a subida de nível e mostrar os novos atributos.
